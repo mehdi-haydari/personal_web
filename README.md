@@ -10,7 +10,7 @@ With Node.js 22.12 or later on the 22.x line, or Node.js 24 or later, run:
 npm ci
 npm run dev
 ```
-
+ 
 ## Content
 
 - `src/HomePage.jsx`: professional experience, selected work, and expandable technical cases.
