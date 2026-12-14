@@ -13,6 +13,8 @@ export default defineConfig(({ isSsrBuild }) => ({
           input: [
             fileURLToPath(new URL("./index.html", import.meta.url)),
             fileURLToPath(new URL("./projects/real-estate-voice-assistant/index.html", import.meta.url)),
+            fileURLToPath(new URL("./blog/index.html", import.meta.url)),
+            fileURLToPath(new URL("./blog/beyond-the-prototype/index.html", import.meta.url)),
           ],
         },
       },

@@ -2,10 +2,14 @@ import { readFile, writeFile } from "node:fs/promises";
 import { renderToString } from "react-dom/server";
 import HomePage from "./HomePage.jsx";
 import VoiceAgentPage from "./VoiceAgentPage.jsx";
+import BlogIndexPage from "./BlogIndexPage.jsx";
+import BlogArticlePage from "./BlogArticlePage.jsx";
 
 const pages = [
   ["dist/index.html", <HomePage />],
   ["dist/projects/real-estate-voice-assistant/index.html", <VoiceAgentPage />],
+  ["dist/blog/index.html", <BlogIndexPage />],
+  ["dist/blog/beyond-the-prototype/index.html", <BlogArticlePage />],
 ];
 const entry = '<div id="root"></div>';
 
