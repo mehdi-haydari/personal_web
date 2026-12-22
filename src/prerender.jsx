@@ -1,3 +1,4 @@
+import NextTokenPage from "./NextTokenPage.jsx";
 import { readFile, writeFile } from "node:fs/promises";
 import { renderToString } from "react-dom/server";
 import HomePage from "./HomePage.jsx";
@@ -10,6 +11,7 @@ const pages = [
   ["dist/projects/real-estate-voice-assistant/index.html", <VoiceAgentPage />],
   ["dist/blog/index.html", <BlogIndexPage />],
   ["dist/blog/beyond-the-prototype/index.html", <BlogArticlePage />],
+  ["dist/blog/how-an-llm-chooses-the-next-token/index.html", <NextTokenPage />],
 ];
 const entry = '<div id="root"></div>';
 

@@ -1,3 +1,4 @@
+import NextTokenCard from "./NextTokenCard.jsx";
 import SiteHeader from "./SiteHeader.jsx";
 
 export default function HomePage() {
@@ -198,6 +199,7 @@ export default function HomePage() {
 
         <section className="shell section" id="blog" aria-labelledby="blog-title">
           <div className="section-title"><div><div className="eyebrow">05 / Selected blog posts</div><h2 id="blog-title">Notes from the work.</h2></div><a className="project-link" href="blog/">View all posts <span aria-hidden="true">↗</span></a></div>
+          <NextTokenCard heading="h3" />
           <div className="blog-card"><a href="blog/beyond-the-prototype/"><img className="blog-card-image" src="assets/anuxti-architecture-cover.webp" width="1672" height="941" loading="lazy" alt="A sound wave branches through modular signal paths and recombines into a refined wave" /></a><div className="blog-card-body"><div className="blog-card-meta">Applied AI · Architecture · Retrospective</div><h3><a className="text-link" href="blog/beyond-the-prototype/">Beyond the Prototype: Rethinking the Architecture of an AI Voice Assistant ↗</a></h3><p>Lessons in structured extraction, context management, deterministic workflows, and AI evaluation from revisiting Anuxti.</p><a className="project-link" href="blog/beyond-the-prototype/">Read the article <span aria-hidden="true">↗</span></a></div></div>
         </section>
 
