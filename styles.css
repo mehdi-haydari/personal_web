@@ -87,6 +87,7 @@ h2 { font: 700 clamp(24px, 3.8vw, 44px)/1.25 var(--pixel); letter-spacing: -.04e
 .text-link { text-decoration: underline; text-decoration-color: #616b53; text-underline-offset: 5px; text-decoration-thickness: 1px; }
 .project-link { display: inline-flex; gap: 15px; margin-top: 22px; color: var(--lime); font-size: 14px; font-weight: 600; }
 .blog-card { border: 1px solid var(--line); background: #0a0b0a; max-width: 850px; overflow: hidden; }
+.blog-card + .blog-card { margin-top: 32px; }
 .blog-card-body { padding: 28px 32px; }
 .blog-card-image { width: 100%; aspect-ratio: 16 / 7; object-fit: cover; object-position: center; border-bottom: 1px solid var(--line); }
 .blog-card-meta { color: var(--lime); font: 11px/1.6 var(--mono); text-transform: uppercase; letter-spacing: .08em; }
